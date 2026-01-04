@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="site-header">
+  <a href="index.html" class="logo">Mom Saree Store</a>
+
+  <a href="cart.html" class="cart-link">
+    🛒 Cart (<span id="cartCount">0</span>)
+  </a>
+</header>
+
+
+  <h1>Checkout</h1>
+
+  <form id="checkoutForm" class="checkout-form">
+
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="text" id="phone" placeholder="Phone Number" required>
+    <textarea id="address" placeholder="Full Address" required></textarea>
+
+    <p><strong>Payment Method:</strong> Cash on Delivery</p>
+
+    <button type="submit">Place Order</button>
+  </form>
+
+  <script type="module" src="/js/main.js"></script>
+
+</body>
+</html>
